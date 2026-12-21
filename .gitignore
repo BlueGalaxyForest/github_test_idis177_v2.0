@@ -1,0 +1,43 @@
+# ===== Java / Maven 构建产物 =====
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+
+# ===== 日志文件 =====
+*.log
+logs/
+
+# ===== IDE：IntelliJ IDEA =====
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# ===== IDE：Eclipse =====
+.settings/
+.project
+.classpath
+.factorypath
+bin/
+
+# ===== IDE：VS Code =====
+.vscode/
+
+# ===== 操作系统生成文件 =====
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ===== 本地工具/缓存目录 =====
+.search_index/
+
+# ===== 其他临时文件 =====
+*.tmp
+*.bak
+*.swp
+*~
